@@ -1,0 +1,14 @@
+# IDE
+.idea/
+*.iml
+
+# Android / Gradle build
+build/
+.gradle/
+.kotlin/
+.cxx/
+captures/
+local.properties
+
+# Прочее
+*.hprof
